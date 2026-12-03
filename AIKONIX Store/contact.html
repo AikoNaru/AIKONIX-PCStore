@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact the Aikonix project creator with questions about the gaming gear concept.">
+    <title>Contact | Aikonix</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Page-specific internal CSS: contact form accent. -->
+    <style>
+      .contact-hero {
+        background:
+          radial-gradient(ellipse at 90% 20%, rgba(151, 125, 255, .22), transparent 38%),
+          linear-gradient(135deg, #00033D, #0033FF);
+      }
+
+      .contact-form-wrap {
+        border-top: 2px solid #977dff;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Aikonix home">
+          <span class="brand-mark">AX</span>
+          <span class="brand-name">aikonix<span class="brand-period">.</span>
+          </span>
+        </a>
+        <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
+        <label class="menu-button" for="menu-toggle" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </label>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="builds.html">PC Builds</a>
+          <a href="components.html">Components</a>
+          <a href="handhelds.html">Handhelds</a>
+          <a href="peripherals.html">Peripherals</a>
+          <a href="about.html">About</a>
+          <a class="nav-contact active" href="contact.html">Contact <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero contact-hero">
+        <div class="container">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span> GET IN TOUCH</p>
+          <h1>Let’s talk <span class="accent-text">gear.</span>
+          </h1>
+          <p>Have a question or an idea for your setup? Send us a note using the form or email us directly.</p>
+        </div>
+      </section>
+      <section class="section container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">SAY HELLO</p>
+          <h2>We’d love to<br>
+            <em>hear from you.</em>
+          </h2>
+          <p>Reach out using the email address below or send a message with the form.</p>
+          <div class="contact-detail">
+            <span class="detail-icon">@</span>
+            <div>
+              <span class="detail-label">EMAIL</span>
+              <a href="mailto:egalexofficial@gmail.com">egalexofficial@gmail.com</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <p class="eyebrow">SEND A MESSAGE</p>
+          <form class="contact-form" action="mailto:egalexofficial@gmail.com" method="post" enctype="text/plain">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="How should we address you?" required>
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <label for="topic">What’s on your mind?</label>
+            <select id="topic" name="topic">
+              <option>PC builds</option>
+              <option>Components</option>
+              <option>Handhelds</option>
+              <option>Peripherals</option>
+              <option>Something else</option>
+            </select>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us a little more..." required></textarea>
+            <button class="button button-primary" type="submit">Prepare email <span aria-hidden="true">↗</span>
+            </button>
+            <p class="form-note">This static project has no message server. Submitting opens your email app.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="index.html">
+          <span class="brand-mark">AX</span>
+          <span class="brand-name">aikonix<span class="brand-period">.</span>
+          </span>
+        </a>
+        <p>Your iconic gaming experience starts here.</p>
+        <div class="footer-links">
+          <a href="about.html">Our story</a>
+          <a href="contact.html">Contact</a>
+          <a href="builds.html">Shop PCs</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 Aikonix. Student project concept.</span>
+        <span>Play your way<span class="accent-text">.</span>
+        </span>
+      </div>
+    </footer>
+  </body>
+</html>
